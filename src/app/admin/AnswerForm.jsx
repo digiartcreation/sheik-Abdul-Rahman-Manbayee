@@ -7,7 +7,7 @@ import { apiPut } from "./api";
 const toForm = (question) => ({
   question: question.question,
   answer: question.answer,
-  // The site shows "admin" as Manbayee.com, so it is left empty here and stays the default.
+  // The site shows "admin" as Manbayee.in, so it is left empty here and stays the default.
   answeredBy: question.answeredBy === "admin" ? "" : question.answeredBy,
   // Answering a waiting question is nearly always in order to publish it.
   status: question.answer ? question.status : "PUBLISHED",
@@ -119,7 +119,7 @@ export default function AnswerForm({ question, onSaved, onCancel }) {
           <input
             id="qa-by"
             type="text"
-            placeholder="Manbayee.com"
+            placeholder="Manbayee.in"
             value={form.answeredBy}
             onChange={set("answeredBy")}
             aria-invalid={Boolean(errorFor("answeredBy"))}

@@ -80,7 +80,7 @@ export async function updateQuestion(id, data) {
     data: {
       question: data.question,
       answer: data.answer || null,
-      // "admin" is what the imported rows carry; the site shows it as Manbayee.com.
+      // "admin" is what the imported rows carry; the site shows it as Manbayee.in.
       answeredBy: data.answeredBy || (data.answer ? "admin" : null),
       status: data.status,
     },

@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="container footer-grid">
         {/* About */}
         <div className="footer-section footer-about">
-          <h3>Manbayee.com</h3>
+          <h3>Manbayee.in</h3>
           <p>
             குர்ஆன், ஹதீஸ் மற்றும் அவற்றின் பொருள்தொகுப்புகள் — ஸலஃபுஸ்
             ஸாலிஹீன்களின் வழிமுறைப்படி தெளிவாக அளிப்பதும், புரிந்துகொள்வதும்,
@@ -52,7 +52,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <div className="container">
-          © {new Date().getFullYear()} Manbayee.com. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.
+          © {new Date().getFullYear()} Manbayee.in. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.
         </div>
       </div>
     </footer>

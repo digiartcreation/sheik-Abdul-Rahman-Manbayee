@@ -72,7 +72,7 @@ const toPublicQuestion = (q) => ({
   question: q.question,
   answer: q.answer,
   // "admin" on every imported row, and the default for answers given in /admin.
-  answeredBy: !q.answeredBy || q.answeredBy === "admin" ? "Manbayee.com" : q.answeredBy,
+  answeredBy: !q.answeredBy || q.answeredBy === "admin" ? "Manbayee.in" : q.answeredBy,
   date: q.publishedAt.toISOString().slice(0, 10),
 });
 
